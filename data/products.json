@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-30T12:30:07.158Z",
+    "updatedAt": "2026-12-31T12:51:08.774Z",
     "source": "cjdropshipping",
     "note": "Hand-picked evergreen bestsellers. Images are placeholders until scripts/fetch-products.mjs matches each pick to a live CJdropshipping listing and fills in real supplier photos, prices, and SKUs."
   },
